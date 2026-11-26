@@ -1,19 +1,22 @@
 # Video Production Skill
 
-面向 AI 助手的通用视频制作 Skill。可以从选题、讲稿或已有素材开工，制作短视频、科普讲解和教程，也可以接手现有工程的局部修订。
+一套从参考片、选题或已有素材出发的视频制作 Skill。先定观众要看到什么，再选择画风、镜头运动、剪辑节奏和声音，必要时读取对应的专业 Skill。
 
 ## 开始使用
 
-1. 克隆仓库或从 GitHub 下载 ZIP，解压后将项目目录命名为 `video-production`。
-2. 将整个目录交给能访问项目文件和执行命令的 AI 助手，或将它导入支持 Skill 的助手。所需参考文件和 [SKILL.md](SKILL.md) 一起保存。
-3. 把选题、讲稿或素材交给助手，并说明目标画幅、语言和交付物。
+克隆或下载整个仓库，将目录命名为 `video-production`。把目录交给能访问项目文件的 AI 助手，或导入支持 Skill 的助手。入口是 [SKILL.md](SKILL.md)。
 
-> 请使用 video-production，把我提供的素材和讲稿做成一条竖屏科普视频。先做一段有声样片，保留可编辑的镜头表。成片交付 MP4、中文字幕和封面。
+> 请用 video-production 做一条竖屏短片。我提供了讲稿、参考片和实拍素材。先给两个不同的风格方案，用同一段内容写清开场、镜头运动、转场和声音，再推荐一套做有声样片。
 
-## 制作流程
+## 从哪里开始读
 
-- [制作路线](references/production-routes.md)介绍素材混剪、口播剪辑、代码动画和网页仿真录制。
-- [时间轴与版本](references/timeline.md)包含可编辑分镜示例，以及横竖版、双语版和局部修订方法。
-- [成片验收与发布](references/release-check.md)包含 FFmpeg 验收命令、审片要点和多平台交付清单。
+| 我现在要做什么 | 打开 |
+| --- | --- |
+| 为选题选风格，比较白板、纸雕、蓝图、实拍或产品动效 | [视频风格库](references/style-catalog.md) · [风格配方](references/style-recipes.md) |
+| 从参考片提炼美术和运动，做成后续镜头能复用的规则 | [参考片拆解方法](references/reference-to-style.md) · [风格说明模板](templates/style-guide.md) |
+| 根据风格找手绘、SRT 白板、运镜提示词、HyperFrames 或 Remotion | [专业 Skill 路由](references/skill-routing.md) |
+| 看同一个主题用不同风格怎么分镜 | [纸桥实验的五套分镜](examples/one-brief-many-styles.md) |
+| 进入分镜、配音、剪辑或动效制作 | [选题、口播与美术](references/story-and-art.md) · [制作路线](references/production-routes.md) · [配音与混音](references/audio.md) · [时间轴与版本](references/timeline.md) |
+| 审片、核对交付文件或准备发布 | [成片验收与发布](references/release-check.md) · [纯文本入口](https://raw.githubusercontent.com/songofhawk/video-production/main/references/release-check.md) |
 
-网页仿真路线有一个独立的[变色龙科普教程](https://github.com/songofhawk/science-video-from-simulation)。
+原项目的风格档案、引擎实验及外部参考见 [经验来源](references/sources.md)。

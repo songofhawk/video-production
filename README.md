@@ -17,7 +17,8 @@
 | 看清六个维度、谁来决定、什么时候需要审样片 | [主工作流](SKILL.md) · [制作 Brief](templates/production-brief.md) |
 | 为选题选风格，比较白板、纸雕、蓝图、实拍或产品动效 | [视频风格库](references/style-catalog.md) · [风格配方](references/style-recipes.md) |
 | 从参考片提炼美术和运动，做成后续镜头能复用的规则 | [参考片拆解方法](references/reference-to-style.md) · [风格说明模板](templates/style-guide.md) |
-| 根据风格找手绘、SRT 白板、运镜提示词、HyperFrames 或 Remotion | [专业 Skill 路由](references/skill-routing.md) |
+| 为镜头准备插画或运镜提示词，或制作逐笔白板段落 | [素材与专项镜头](references/skill-routing.md#素材与专项镜头) |
+| 选择 HyperFrames 或 Remotion，合成画面、声音和字幕并导出 | [合成与渲染](references/skill-routing.md#合成与渲染) |
 | 看同一个主题用不同风格怎么分镜 | [纸桥实验的五套分镜](examples/one-brief-many-styles.md) |
 | 进入分镜、配音、剪辑或动效制作 | [选题、口播与美术](references/story-and-art.md) · [制作路线](references/production-routes.md) · [配音与混音](references/audio.md) · [时间轴与版本](references/timeline.md) |
 | 审片、核对交付文件或准备发布 | [成片验收与发布](references/release-check.md) · [纯文本入口](https://raw.githubusercontent.com/songofhawk/video-production/main/references/release-check.md) |

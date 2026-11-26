@@ -38,7 +38,7 @@ description: 从题材、稿件、素材或参考片制作视频，适合选风�
 
 1. **定主线与范围。** 用 [制作 Brief](templates/production-brief.md) 记下本片六个维度的关键决定，尤其是用户约束、关键假设和待定项。按 [选题、口播与美术](references/story-and-art.md) 写主线，安排证据和镜头任务。
 2. **把风格写成规则。** 参考已有系列或读 [参考片拆解方法](references/reference-to-style.md)，从 [视频风格库](references/style-catalog.md) 和 [风格配方](references/style-recipes.md) 找合适的做法。用 [风格说明模板](templates/style-guide.md) 记录少量跨镜头规则和可变化项。混用画法时，让过渡说明它们各自承担的任务。比较方案可参考 [同题异风格分镜](examples/one-brief-many-styles.md)。
-3. **选工具，验证代表段。** 按 [专业 Skill 路由](references/skill-routing.md) 读取当前所需的上游入口和引用。适合时用一段约 5–15 秒的预览同时检验开场、关键动作和转场，声音参与叙事时也带上。简单改片可以直接验证受影响的时间窗。按决策规则决定是继续制作，还是把样片交给用户作选择。
+3. **选工具，验证代表段。** 按 [专业 Skill 路由](references/skill-routing.md) 选择当前环节需要的上游入口。插画与运镜提示词用于准备素材，白板等专项流程制作对应镜头，合成框架负责时间轴与导出。适合时用一段约 5–15 秒的预览检验开场、关键动作和转场，声音参与叙事时也带上。简单改片可以直接验证受影响的时间窗。按决策规则决定是否需要用户审阅样片。
 4. **成片与复检。** 用 [制作路线](references/production-routes.md)、[配音与混音](references/audio.md) 和 [时间轴与版本](references/timeline.md) 扩展并对齐全片。横竖版分别重排主体和字幕，双语版分别对齐音轨和屏显文字。按 [成片验收与发布](references/release-check.md) 审实际导出文件，交付用户要的文件并记录验证结果。
 
 项目和专业技能的参考来源见 [经验来源](references/sources.md)。
